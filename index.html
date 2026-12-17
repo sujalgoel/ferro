@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Ferro: everything that matters, pulled to you</title>
+		<meta
+			name="description"
+			content="Ferro is a notification assistant made of magnetic liquid. It reaches for what matters and lets the rest slide off. A concept by Sujal Goel."
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<canvas id="stage" aria-hidden="true"></canvas>
+
+		<header class="bar">
+			<a class="logo" href="#top">ferro</a>
+			<nav aria-label="On this page">
+				<a href="#reach">It reaches</a>
+				<a href="#noise">Noise</a>
+				<a href="#quiet">Quiet hours</a>
+				<a class="cta" href="#pull">Pull one off</a>
+			</nav>
+		</header>
+
+		<main>
+			<section
+				id="top"
+				class="s"
+				data-scene
+				data-magnet="cursor"
+				data-bg="#2238ff"
+				data-fg="#ffffff"
+				data-word="ferro"
+				data-wordcol="#3a50ff"
+				data-wy="0.22"
+				data-wx="0.3"
+				data-x="1.15"
+				data-size="1.1"
+			>
+				<div class="copy hero">
+					<h1>Everything that matters, pulled to you.</h1>
+					<p>
+						Ferro is a notification assistant made of magnetic
+						liquid. It reaches for what's important and lets the
+						rest slide off.
+					</p>
+				</div>
+				<p class="hint">
+					<span class="key">Move</span> your cursor, it's the magnet.
+					<span class="key">Hold</span> to pull.
+				</p>
+			</section>
+
+			<section
+				id="reach"
+				class="s"
+				data-scene
+				data-magnet="cards"
+				data-bg="#ff5a1f"
+				data-fg="#1a0d08"
+				data-word="reach"
+				data-wordcol="#ff7442"
+				data-wy="0.2"
+				data-wx="0.25"
+				data-x="1.05"
+				data-size="0.95"
+			>
+				<div class="copy">
+					<h2>It reaches for what matters.</h2>
+					<p>
+						A hundred things ping you a day. Ferro leans toward the
+						few that change your plans, so you can see what's
+						important before you read a word.
+					</p>
+					<p class="small">Point at a card. It follows.</p>
+				</div>
+				<ul class="notes" aria-label="Notifications">
+					<li class="note">
+						<span class="app" style="--c: #34c759">☎</span>
+						<div>
+							<b>Mum</b><span>Missed call · 2 min ago</span>
+						</div>
+					</li>
+					<li class="note">
+						<span class="app" style="--c: #0a84ff">✈</span>
+						<div>
+							<b>Flight moved to 6:40 pm</b
+							><span>Gate B12 · two hours later</span>
+						</div>
+					</li>
+					<li class="note">
+						<span class="app" style="--c: #ff375f">₹</span>
+						<div>
+							<b>Rent is due tomorrow</b
+							><span>₹28,000 to Mr Sharma</span>
+						</div>
+					</li>
+				</ul>
+			</section>
+
+			<section
+				id="noise"
+				class="s"
+				data-scene
+				data-magnet="drip"
+				data-bg="#d4ff3b"
+				data-fg="#141a05"
+				data-word="drip"
+				data-wordcol="#c4f02a"
+				data-wy="0.2"
+				data-wx="0.25"
+				data-x="1.05"
+				data-size="0.95"
+			>
+				<div class="copy">
+					<h2>The noise slides off.</h2>
+					<p>
+						What doesn't matter drips away on its own. Nothing to
+						swipe, nothing to clear.
+					</p>
+					<ul class="gone">
+						<li>Someone liked a photo from 2021</li>
+						<li>Your weekly screen time report</li>
+						<li>12 people viewed your profile</li>
+						<li>A sale you never signed up for</li>
+					</ul>
+				</div>
+			</section>
+
+			<section
+				id="quiet"
+				class="s"
+				data-scene
+				data-magnet="quiet"
+				data-bg="#0e1030"
+				data-fg="#eef0ff"
+				data-word="hush"
+				data-wordcol="#171a45"
+				data-wy="0.2"
+				data-x="0"
+				data-size="1"
+			>
+				<div class="copy center">
+					<h2>After 10 pm it lies flat.</h2>
+					<p>
+						Quiet hours turn Ferro into a still mirror. Nothing
+						reaches you until 7, unless it's someone you'd want to
+						wake up for.
+					</p>
+					<label class="switch"
+						><input
+							id="quiet-toggle"
+							type="checkbox"
+							checked
+						/><span class="track"><span class="knob"></span></span
+						><span class="lbl">Quiet hours</span></label
+					>
+				</div>
+			</section>
+
+			<section
+				id="pull"
+				class="s"
+				data-scene
+				data-magnet="cursor"
+				data-bg="#ff4fa3"
+				data-fg="#2a0617"
+				data-word="pull"
+				data-wordcol="#ff6cb4"
+				data-wy="0.2"
+				data-x="0"
+				data-size="1.05"
+			>
+				<div class="copy center">
+					<h2>Go on, pull one off.</h2>
+					<p>Press and hold anywhere. Keep holding.</p>
+				</div>
+			</section>
+		</main>
+
+		<footer class="foot">
+			<p>
+				<b>Ferro is a concept, not a real product.</b> Designed and
+				built by
+				<a
+					href="https://hecodesforme.com"
+					target="_blank"
+					rel="noopener"
+					>Sujal Goel</a
+				>. One hand-written WebGL2 shader, no 3D files.
+			</p>
+		</footer>
+
+		<p class="nogl">
+			This browser can't draw the liquid. It needs WebGL 2, which any
+			recent Chrome, Safari, Edge or Firefox has.
+		</p>
+		<script type="module" src="main.js"></script>
+	</body>
+</html>
